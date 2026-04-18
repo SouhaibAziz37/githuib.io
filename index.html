@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Souhaib Aziz | Python Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo / Brand -->
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>SA<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"     class="nav-link active">Home</a></li>
+        <li><a href="#about"    class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Right Controls -->
+      <div class="nav-controls">
+        <!-- Dark / Light Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-sun" id="themeIcon"></i>
+        </button>
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <!-- Decorative grid lines -->
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <!-- Eyebrow label -->
+      <span class="hero-label fade-in">Hello, World 👋</span>
+
+      <!-- Name -->
+      <h1 class="hero-name fade-in delay-1">
+        SOUHAIB<br /><span class="accent">AZIZ</span>
+      </h1>
+
+      <!-- Title -->
+      <p class="hero-title fade-in delay-2">
+        Python Developer&nbsp;
+        <span class="separator">|</span>&nbsp;
+        Machine Learning Enthusiast
+      </p>
+
+      <!-- Tagline -->
+      <p class="hero-tagline fade-in delay-3">
+        Passionate about building data-driven solutions and continuously
+        improving through real-world projects.
+      </p>
+
+      <!-- CTA -->
+      <div class="hero-cta fade-in delay-4">
+        <a href="#projects" class="btn btn-primary">
+          View My Work <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+
+    <!-- Floating code block decoration -->
+    <div class="hero-code fade-in delay-5" aria-hidden="true">
+      <div class="code-window">
+        <div class="code-dots">
+          <span></span><span></span><span></span>
+        </div>
+        <pre class="code-body"><code><span class="c-keyword">import</span> numpy <span class="c-keyword">as</span> np
+<span class="c-keyword">import</span> pandas <span class="c-keyword">as</span> pd
+<span class="c-keyword">from</span> sklearn.linear_model <span class="c-keyword">import</span> (
+    LinearRegression
+)
+
+<span class="c-comment"># Building smart solutions 🚀</span>
+model = LinearRegression()
+model.fit(X_train, y_train)
+score = model.score(X_test, y_test)
+<span class="c-func">print</span>(<span class="c-str">f"Score: {score:.2f}"</span>)</code></pre>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="section about" id="about">
+    <div class="container">
+
+      <!-- Section Header --> 
+       <div class="section-header">
+        <span class="section-tag"></span>
+        <h2 class="section-title">About <span class="accent">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="about-grid">
+
+        <!-- Profile Card -->
+        <div class="about-profile reveal">
+          <div class="profile-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-inner">
+              <i class="fas fa-user-astronaut"></i>
+            </div>
+          </div>
+          <div class="profile-info">
+            <h3>Souhaib Aziz</h3>
+            <p class="profile-role">Python Developer</p>
+            <div class="profile-stats">
+              <div class="stat">
+                <span class="stat-value">2</span>
+                <span class="stat-label">Projects</span>
+              </div>
+              <div class="stat">
+                <span class="stat-value">3.01</span>
+                <span class="stat-label">CGPA</span>
+              </div>
+              <div class="stat">
+                <span class="stat-value">06</span>
+                <span class="stat-label">Semester</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bio + Skills -->
+        <div class="about-details">
+          <!-- Bio -->
+          <div class="bio-box reveal">
+            <p>
+              Beginner Python Developer with a strong interest in Machine Learning
+              and Artificial Intelligence. Skilled in Python programming, data
+              handling, and basic model development using libraries like NumPy,
+              Pandas, and Scikit-learn. Passionate about building data-driven
+              solutions and continuously improving through hands-on projects and
+              learning.
+            </p>
+          </div>
+
+          <!-- Skills -->
+          <div class="skills-section reveal">
+            <h3 class="skills-heading">Skills &amp; Technologies</h3>
+
+            <!-- Programming -->
+            <div class="skill-group">
+              <h4 class="skill-group-label"><i class="fas fa-code"></i> Programming</h4>
+              <div class="skill-bars">
+                <div class="skill-bar-item">
+                  <div class="skill-bar-info">
+                    <span>Python</span><span>85%</span>
+                  </div>
+                  <div class="skill-bar-track">
+                    <div class="skill-bar-fill" data-width="85"></div>
+                  </div>
+                </div>
+                <div class="skill-bar-item">
+                  <div class="skill-bar-info">
+                    <span>C++ (Basic)</span><span>40%</span>
+                  </div>
+                  <div class="skill-bar-track">
+                    <div class="skill-bar-fill" data-width="40"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ML & Data Badges -->
+            <div class="skill-group">
+              <h4 class="skill-group-label"><i class="fas fa-brain"></i> Machine Learning &amp; Data</h4>
+              <div class="badge-grid">
+                <span class="badge">NumPy</span>
+                <span class="badge">Pandas</span>
+                <span class="badge">Scikit-learn</span>
+                <span class="badge">Data Preprocessing</span>
+                <span class="badge">Matplotlib</span>
+              </div>
+            </div>
+
+            <!-- Web -->
+            <div class="skill-group">
+              <h4 class="skill-group-label"><i class="fas fa-globe"></i> Web (Basic)</h4>
+              <div class="badge-grid">
+                <span class="badge badge-web">HTML</span>
+                <span class="badge badge-web">CSS</span>
+                <span class="badge badge-web">JavaScript</span>
+              </div>
+            </div>
+
+            <!-- Languages -->
+            <div class="skill-group">
+              <h4 class="skill-group-label"><i class="fas fa-language"></i> Languages</h4>
+              <div class="badge-grid">
+                <span class="badge badge-lang">Urdu</span>
+                <span class="badge badge-lang">English</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education Card -->
+          <div class="edu-card reveal">
+            <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div class="edu-info">
+              <h4>BSCS (Undergraduate)</h4>
+              <p>Semester: <strong>06</strong> &nbsp;|&nbsp; CGPA: <strong>3.01</strong></p>
+            </div>
+          </div>
+
+        </div><!-- /about-details -->
+      </div><!-- /about-grid -->
+    </div>
+  </section>
+
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"></span>
+        <h2 class="section-title">What I Am <span class="accent">Offering</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fab fa-python"></i></div>
+          <h3>Python Development</h3>
+          <p>Writing clean, readable Python scripts and programs — from automation
+             tasks to data-processing pipelines.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Script writing &amp; automation</li>
+            <li><i class="fas fa-check"></i> OOP with Python</li>
+            <li><i class="fas fa-check"></i> File &amp; data handling</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal delay-1">
+          <div class="service-icon"><i class="fas fa-robot"></i></div>
+          <h3>Basic ML Models</h3>
+          <p>Building and evaluating fundamental machine learning models for
+             regression and classification tasks.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Linear &amp; logistic regression</li>
+            <li><i class="fas fa-check"></i> Scikit-learn pipelines</li>
+            <li><i class="fas fa-check"></i> Model evaluation &amp; scoring</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal delay-2">
+          <div class="service-icon"><i class="fas fa-chart-bar"></i></div>
+          <h3>Data Analysis</h3>
+          <p>Exploring and summarising datasets using Pandas and visualising
+             key insights with Matplotlib.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Data cleaning &amp; preprocessing</li>
+            <li><i class="fas fa-check"></i> Exploratory data analysis</li>
+            <li><i class="fas fa-check"></i> Chart &amp; plot generation</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal delay-3">
+          <div class="service-icon"><i class="fas fa-database"></i></div>
+          <h3>Data Preprocessing</h3>
+          <p>Transforming raw data into model-ready datasets through
+             feature engineering and data wrangling.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Missing value handling</li>
+            <li><i class="fas fa-check"></i> Feature selection</li>
+            <li><i class="fas fa-check"></i> Normalisation &amp; encoding</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal delay-4">
+          <div class="service-icon"><i class="fas fa-calculator"></i></div>
+          <h3>Numerical Computing</h3>
+          <p>Leveraging NumPy for efficient array operations and mathematical
+             computations required in ML workflows.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Array &amp; matrix operations</li>
+            <li><i class="fas fa-check"></i> Statistical computation</li>
+            <li><i class="fas fa-check"></i> NumPy integration</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal delay-5">
+          <div class="service-icon"><i class="fas fa-code"></i></div>
+          <h3>Basic Web Pages</h3>
+          <p>Creating simple, structured, and responsive web pages using
+             HTML, CSS, and vanilla JavaScript.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Semantic HTML structure</li>
+            <li><i class="fas fa-check"></i> CSS styling &amp; layout</li>
+            <li><i class="fas fa-check"></i> Basic JS interactivity</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"></span>
+        <h2 class="section-title">My <span class="accent">Projects</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card reveal">
+          <div class="project-number">01</div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="ptag">Python</span>
+              <span class="ptag">Scikit-learn</span>
+              <span class="ptag">Pandas</span>
+            </div>
+            <h3>Student Performance Prediction</h3>
+            <p>Developed a machine learning model to predict student scores
+               based on academic and personal factors. Used Pandas for data
+               preprocessing and Scikit-learn for training a Linear Regression
+               model that achieved accurate predictions on test data.</p>
+            <div class="project-features">
+              <div class="pf-item"><i class="fas fa-circle-dot"></i> Data preprocessing with Pandas</div>
+              <div class="pf-item"><i class="fas fa-circle-dot"></i> Linear Regression model</div>
+              <div class="pf-item"><i class="fas fa-circle-dot"></i> Accurate score prediction</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal delay-2">
+          <div class="project-number">02</div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="ptag">Python</span>
+              <span class="ptag">Regression</span>
+              <span class="ptag">Matplotlib</span>
+            </div>
+            <h3>House Price Prediction System</h3>
+            <p>Built a regression model to estimate house prices from
+               structured property data. Applied data cleaning, feature
+               selection, and model training to achieve reliable estimates,
+               then visualised the results using Matplotlib for clear
+               interpretation.</p>
+            <div class="project-features">
+              <div class="pf-item"><i class="fas fa-circle-dot"></i> Data cleaning &amp; feature selection</div>
+              <div class="pf-item"><i class="fas fa-circle-dot"></i> Regression model training</div>
+              <div class="pf-item"><i class="fas fa-circle-dot"></i> Matplotlib result visualisation</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"></span>
+        <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-info reveal">
+          <p class="contact-intro">
+            Have a project idea or just want to say hello? Feel free to reach
+            out — I'm always open to learning and collaboration.
+          </p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="ci-icon"><i class="fas fa-phone"></i></div>
+              <div class="ci-text">
+                <span>Phone</span>
+                <a href="tel:+923156802930">+92 315 6802930</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+              <div class="ci-text">
+                <span>Email</span>
+                <a href="mailto:souhaibaziz37@gmail.com">souhaibaziz37@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="ci-text">
+                <span>Location</span>
+                <a>Pakistan</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap reveal delay-2">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="off" />
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" autocomplete="off" />
+              <span class="form-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Your message here..."></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message <i class="fas fa-paper-plane"></i>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Message sent successfully!
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#home" class="footer-logo">
+          <span class="logo-bracket">&lt;</span>SA<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p class="footer-copy">
+          &copy; <span id="year"></span> Souhaib Aziz. All rights reserved.
+        </p>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ========== SCROLL TO TOP BUTTON ========== -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
